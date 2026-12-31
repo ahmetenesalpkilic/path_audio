@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Android 11 ve altı. PathAudioPrefs, Deepgram ve Gemini API anahtarlarını düz metin içerir; yedeğe girmez. -->
-<full-backup-content>
-    <exclude domain="sharedpref" path="PathAudioPrefs.xml" />
-</full-backup-content>

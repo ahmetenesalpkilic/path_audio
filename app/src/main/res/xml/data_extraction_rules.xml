@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Android 12 ve üstü. API anahtarları bulut yedeğine girmez; cihazdan cihaza aktarım etkilenmez. -->
-<data-extraction-rules>
-    <cloud-backup>
-        <exclude domain="sharedpref" path="PathAudioPrefs.xml" />
-    </cloud-backup>
-</data-extraction-rules>

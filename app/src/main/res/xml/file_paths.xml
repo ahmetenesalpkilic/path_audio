@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<paths>
-    <!-- Paylaşım için geçici dosyalar (PDF/Word/metin) -->
-    <cache-path name="share_cache" path="." />
-    <!-- Not resimleri ve uygulama dosyaları -->
-    <files-path name="app_files" path="." />
-</paths>
